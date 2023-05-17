@@ -4,14 +4,14 @@ This software package allows a user to plan, track and optimise the menu aspects
 
 ## Relationships
 
-Event [M-M] Recipe: relationship provided by Event_Recipe  
-1 Event can be associated with many Recipes  
-1 Recipe can be associated with many Events
+[Events](./wiki/Model-Event) [M-M] [Recipe](./wiki/Model-Recipe): relationship provided by [Event_Recipe](./wiki/Model-Event_Recipe)  
+1 [Events](./wiki/Model-Event) can be associated with many [Recipe](./wiki/Model-Recipe)s  
+1 [Recipe](./wiki/Model-Recipe) can be associated with many [Events](./wiki/Model-Event)s
 
-Recipe [M-M] Ingredient: relationship provided by Recipe_Ingredient: 
-1 Recipe can be associated with many Ingredients  
-1 Ingredients can be associated with many Recipes
+[Recipe](./wiki/Model-Recipe) [M-M] [Equipment](./wiki/Model-Equipment): relationship provided by [Recipe_Equipment](./wiki/Model-Recipe_Equipment):  
+1 [Recipe](./wiki/Model-Recipe) can be associated with many [Equipment](./wiki/Model-Equipment)  
+1 [Equipment](./wiki/Model-Equipment) can be associated with many [Recipe](./wiki/Model-Recipe)s
 
-Recipe [M-M] Equipment: relationship provided by Recipe_Equipment:  
-1 Recipe can be associated with many Equipment  
-1 Equipment can be associated with many Recipes
+[Recipe](./wiki/Model-Recipe) [M-M] [Ingredients](./wiki/Model-Ingredient): relationship provided by [Recipe_Ingredients](./wiki/Model-Recipe_Ingredient):  
+1 [Recipe](./wiki/Model-Recipe) can be associated with many [Ingredients](./wiki/Model-Ingredient)s  
+1 [Ingredients](./wiki/Model-Ingredient) can be associated with many [Recipe](./wiki/Model-Recipe)s
