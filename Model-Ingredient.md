@@ -1,6 +1,6 @@
 # Model: Ingredient
 
-Ingredient data is referenced by [Recipes](./Recipe) to help plan for what an individual recipe might need.
+Ingredient data is referenced by [Recipes](./Model-Recipe) to help plan for what an individual recipe might need.
 
 ## Shape
 
