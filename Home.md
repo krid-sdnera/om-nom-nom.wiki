@@ -4,14 +4,14 @@ This software package allows a user to plan, track and optimise the menu aspects
 
 ## Relationships
 
-[Events](./wiki/Model-Event) [M-M] [Recipe](./wiki/Model-Recipe): relationship provided by [Event_Recipe](./wiki/Model-Event_Recipe)  
-1 [Events](./wiki/Model-Event) can be associated with many [Recipe](./wiki/Model-Recipe)s  
-1 [Recipe](./wiki/Model-Recipe) can be associated with many [Events](./wiki/Model-Event)s
+[Events](./Model-Event) [M-M] [Recipe](./Model-Recipe): relationship provided by [Event_Recipe](./Model-Event_Recipe)  
+1 [Events](./Model-Event) can be associated with many [Recipe](./Model-Recipe)s  
+1 [Recipe](./Model-Recipe) can be associated with many [Events](./Model-Event)s
 
-[Recipe](./wiki/Model-Recipe) [M-M] [Equipment](./wiki/Model-Equipment): relationship provided by [Recipe_Equipment](./wiki/Model-Recipe_Equipment):  
-1 [Recipe](./wiki/Model-Recipe) can be associated with many [Equipment](./wiki/Model-Equipment)  
-1 [Equipment](./wiki/Model-Equipment) can be associated with many [Recipe](./wiki/Model-Recipe)s
+[Recipe](./Model-Recipe) [M-M] [Equipment](./Model-Equipment): relationship provided by [Recipe_Equipment](./Model-Recipe_Equipment):  
+1 [Recipe](./Model-Recipe) can be associated with many [Equipment](./Model-Equipment)  
+1 [Equipment](./Model-Equipment) can be associated with many [Recipe](./Model-Recipe)s
 
-[Recipe](./wiki/Model-Recipe) [M-M] [Ingredients](./wiki/Model-Ingredient): relationship provided by [Recipe_Ingredients](./wiki/Model-Recipe_Ingredient):  
-1 [Recipe](./wiki/Model-Recipe) can be associated with many [Ingredients](./wiki/Model-Ingredient)s  
-1 [Ingredients](./wiki/Model-Ingredient) can be associated with many [Recipe](./wiki/Model-Recipe)s
+[Recipe](./Model-Recipe) [M-M] [Ingredients](./Model-Ingredient): relationship provided by [Recipe_Ingredients](./Model-Recipe_Ingredient):  
+1 [Recipe](./Model-Recipe) can be associated with many [Ingredients](./Model-Ingredient)s  
+1 [Ingredients](./Model-Ingredient) can be associated with many [Recipe](./Model-Recipe)s
