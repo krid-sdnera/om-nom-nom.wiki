@@ -2,7 +2,7 @@
 
 Recipe data is referenced by [Menus](./Model-Menu) to record the method, [Equipment](./Model-Equipment), and [Ingredients](./Model-Ingredient) which are needed to prepare and serve this recipe.
 
-Equipment items and Ingredients are joined in linking models: [Equipment](./Model-Recipe_Equipment), and [Ingredients](./Model-Recipe_Ingredient)
+Equipment items and Ingredients are joined in linking models: [Recipe_Equipment](./Model-Recipe_Equipment), and [Recipe_Ingredients](./Model-Recipe_Ingredient)
 
 ## Shape
 
